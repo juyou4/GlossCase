@@ -1,0 +1,343 @@
+/* The preview tiles and the document share these colour recipes. The folder
+   colours remain user data and never change with an interface preference. */
+:root,
+[data-palette='graphite'] {
+  --shell-tone: #f4f4f5;
+  --page-tone: #ffffff;
+  --ink-tone: #18181b;
+  --swatch: #71717a;
+  --accent-tone: #18181b;
+  --button: #18181b;
+  --button-end: #2e2e33;
+  --button-text: #ffffff;
+  --tint-mix: color-mix(in srgb, var(--ink) 5%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--ink) 8%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--ink) 11%, var(--paper));
+  --cover-tint-opacity: 0;
+  --night-tone: #17171a;
+  --night-accent: #e4e4e7;
+  --night-button: #ececef;
+  --night-button-end: #d4d4d8;
+  --night-button-text: #141416;
+  --night-tint-mix: color-mix(in srgb, #fff 7%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, #fff 11%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, #fff 13%, var(--paper));
+}
+[data-palette='paper'] {
+  --shell-tone: #f2efe9;
+  --page-tone: #faf8f4;
+  --ink-tone: #23201b;
+  --swatch: #7f7364;
+  --accent-tone: #3d342a;
+  --button: #362f27;
+  --button-end: #4b4237;
+  --button-text: #faf8f4;
+  --tint-mix: color-mix(in srgb, var(--ink) 5%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--ink) 8.5%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--ink) 11%, var(--paper));
+  --cover-tint-opacity: 0.24;
+  --night-tone: #1b1916;
+  --night-accent: #d9cec1;
+  --night-button: #e7e1d8;
+  --night-button-end: #cfc6b9;
+  --night-button-text: #1a1815;
+  --night-tint-mix: color-mix(in srgb, #f5eee3 6.5%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, #f5eee3 10.5%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, #f5eee3 12%, var(--paper));
+}
+[data-palette='mist'] {
+  --shell-tone: #f2f4f7;
+  --page-tone: #ffffff;
+  --ink-tone: #181d26;
+  --swatch: #5d7ea6;
+  --accent-tone: #2e4a70;
+  --button: #2e4a70;
+  --button-end: #243b5a;
+  --button-text: #ffffff;
+  --tint-mix: color-mix(in srgb, var(--swatch) 8%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--swatch) 13%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--swatch) 20%, var(--paper));
+  --cover-tint-opacity: 0.42;
+  --night-tone: #16191f;
+  --night-accent: #9dbce4;
+  --night-button: #3a5982;
+  --night-button-end: #304b6e;
+  --night-button-text: #ffffff;
+  --night-tint-mix: color-mix(in srgb, var(--swatch) 12%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, var(--swatch) 18%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, var(--swatch) 26%, var(--paper));
+}
+[data-palette='sage'] {
+  --shell-tone: #f2f4f2;
+  --page-tone: #ffffff;
+  --ink-tone: #18201c;
+  --swatch: #528474;
+  --accent-tone: #2b594b;
+  --button: #2b594b;
+  --button-end: #21463b;
+  --button-text: #ffffff;
+  --tint-mix: color-mix(in srgb, var(--swatch) 8%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--swatch) 13%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--swatch) 20%, var(--paper));
+  --cover-tint-opacity: 0.42;
+  --night-tone: #161a18;
+  --night-accent: #93c6b5;
+  --night-button: #2f6252;
+  --night-button-end: #265043;
+  --night-button-text: #ffffff;
+  --night-tint-mix: color-mix(in srgb, var(--swatch) 12%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, var(--swatch) 18%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, var(--swatch) 26%, var(--paper));
+}
+[data-palette='apricot'] {
+  --shell-tone: #f4f1ed;
+  --page-tone: #fffefc;
+  --ink-tone: #231d19;
+  --swatch: #a47657;
+  --accent-tone: #7a4e33;
+  --button: #7a4e33;
+  --button-end: #633e28;
+  --button-text: #ffffff;
+  --tint-mix: color-mix(in srgb, var(--swatch) 8.5%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--swatch) 13.5%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--swatch) 20%, var(--paper));
+  --cover-tint-opacity: 0.38;
+  --night-tone: #1b1815;
+  --night-accent: #dbb192;
+  --night-button: #855639;
+  --night-button-end: #6f462d;
+  --night-button-text: #ffffff;
+  --night-tint-mix: color-mix(in srgb, var(--swatch) 12%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, var(--swatch) 18%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, var(--swatch) 26%, var(--paper));
+}
+[data-palette='rose'] {
+  --shell-tone: #f4f1f2;
+  --page-tone: #fffefe;
+  --ink-tone: #231b1e;
+  --swatch: #a36c7d;
+  --accent-tone: #7c4355;
+  --button: #7c4355;
+  --button-end: #643544;
+  --button-text: #ffffff;
+  --tint-mix: color-mix(in srgb, var(--swatch) 8%, var(--paper));
+  --highlight-mix: color-mix(in srgb, var(--swatch) 13%, var(--paper));
+  --tint-border-mix: color-mix(in srgb, var(--swatch) 20%, var(--paper));
+  --cover-tint-opacity: 0.38;
+  --night-tone: #1a1618;
+  --night-accent: #dba3b5;
+  --night-button: #864a5d;
+  --night-button-end: #703d4d;
+  --night-button-text: #ffffff;
+  --night-tint-mix: color-mix(in srgb, var(--swatch) 12%, var(--paper));
+  --night-highlight-mix: color-mix(in srgb, var(--swatch) 18%, var(--paper));
+  --night-tint-border-mix: color-mix(in srgb, var(--swatch) 26%, var(--paper));
+}
+
+:root,
+.palette-preview {
+  color-scheme: light;
+  --bg: var(--shell-tone);
+  --paper: var(--page-tone);
+  --panel: #fff;
+  --field: var(--panel);
+  --ink: var(--ink-tone);
+  --text: color-mix(in srgb, var(--ink) 88%, var(--paper));
+  --muted: color-mix(in srgb, var(--ink) 68%, var(--paper));
+  --faint: color-mix(in srgb, var(--ink) 64%, var(--paper));
+  --icon: color-mix(in srgb, var(--ink) 70%, var(--paper));
+  --line: color-mix(in srgb, var(--ink) 7.5%, var(--paper));
+  --edge: color-mix(in srgb, var(--ink) 12%, var(--paper));
+  --soft: color-mix(in srgb, var(--ink) 4.5%, var(--paper));
+  --hover: color-mix(in srgb, var(--ink) 5%, var(--bg));
+  --tint: var(--tint-mix);
+  --highlight: var(--highlight-mix);
+  --tint-border: var(--tint-border-mix);
+  --accent: var(--accent-tone);
+  --green: var(--accent);
+  --focus: var(--accent);
+  --halo: color-mix(in srgb, var(--accent) 12%, transparent);
+  --travel: var(--panel);
+  --positive: #267a56;
+  --danger: #b4333e;
+  --warning: #805320;
+  --warn-bg: #fcf4e3;
+  --shadow:
+    0 0 0 1px color-mix(in srgb, var(--ink) 6%, transparent),
+    0 1px 3px color-mix(in srgb, var(--ink) 3%, transparent);
+  --lift:
+    0 12px 32px color-mix(in srgb, var(--ink) 10%, transparent),
+    0 2px 6px color-mix(in srgb, var(--ink) 4%, transparent);
+  --surface-shadow:
+    0 1px 2px color-mix(in srgb, var(--ink) 7%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--ink) 5%, transparent);
+  --overlay: color-mix(in srgb, var(--ink) 26%, transparent);
+  --mark: #fef3c7;
+  --mark-hover: #fde68a;
+  --mark-line: #d4a62d;
+  --float-bg: #202024;
+  --float-text: #f4f4f5;
+  --float-link: color-mix(in srgb, var(--night-accent) 48%, white);
+}
+:root[data-theme='night'],
+:root[data-theme='night'] .palette-preview {
+  color-scheme: dark;
+  --paper: var(--night-tone);
+  --bg: color-mix(in srgb, var(--paper) 76%, #000);
+  --panel: color-mix(in srgb, var(--paper) 92%, #fff);
+  --field: color-mix(in srgb, var(--paper) 95%, #fff);
+  --ink: color-mix(in srgb, var(--night-accent) 10%, #f1f1f3);
+  --muted: color-mix(in srgb, var(--ink) 68%, var(--paper));
+  --faint: color-mix(in srgb, var(--ink) 62%, var(--paper));
+  --icon: color-mix(in srgb, var(--ink) 72%, var(--paper));
+  --line: color-mix(in srgb, #fff 8%, var(--paper));
+  --edge: color-mix(in srgb, #fff 13%, var(--paper));
+  --soft: color-mix(in srgb, #fff 6%, var(--paper));
+  --hover: color-mix(in srgb, #fff 7%, var(--bg));
+  --tint: var(--night-tint-mix);
+  --highlight: var(--night-highlight-mix);
+  --tint-border: var(--night-tint-border-mix);
+  --accent: var(--night-accent);
+  --button: var(--night-button);
+  --button-end: var(--night-button-end);
+  --button-text: var(--night-button-text);
+  --focus: var(--night-accent);
+  --halo: color-mix(in srgb, var(--night-accent) 14%, transparent);
+  --travel: color-mix(in srgb, var(--paper) 87%, #fff);
+  --positive: #74cfa6;
+  --danger: #f59ba3;
+  --warning: #f2c88f;
+  --warn-bg: #352b20;
+  --shadow: 0 0 0 1px #ffffff0e, 0 2px 6px #0000001e;
+  --lift: 0 14px 36px #00000055, 0 2px 8px #00000033;
+  --surface-shadow: inset 0 0 0 1px #ffffff10, 0 1px 3px #0000002e;
+  --overlay: rgba(0, 0, 0, 0.52);
+  --mark: #5a4c23;
+  --mark-hover: #6c5a27;
+  --mark-line: #b59648;
+  --float-bg: #2a2a2f;
+  --float-text: #f4f4f5;
+  --float-link: var(--night-accent);
+}
+
+/* Colour controls stay next to the original day/night shortcut. */
+:root.recolour *,
+:root.recolour *::before,
+:root.recolour *::after {
+  transition-duration: 0s !important;
+}
+.theme-tools {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.palette-pop > .icon.trigger {
+  width: 36px;
+  height: 36px;
+}
+.palette-pop .menu {
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - var(--bar) - 12px);
+  overflow: auto;
+  padding: 14px;
+  border-radius: 15px;
+  box-shadow: var(--lift);
+}
+.palette-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 2px 12px;
+}
+.palette-heading h2 {
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.palette-heading .palette-mode {
+  width: 112px;
+  height: 30px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  border-radius: 9px;
+}
+.palette-heading .palette-mode button {
+  font-size: 12px;
+}
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px 8px;
+}
+.palette-grid button {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: stretch;
+  background: var(--panel);
+  gap: 6px;
+  border-radius: 11px;
+  padding: 5px 5px 7px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.palette-grid button:hover {
+  background: var(--soft);
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.palette-grid button[aria-checked='true'] {
+  box-shadow: inset 0 0 0 1.6px var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+  background: var(--tint);
+}
+.palette-grid button:focus-visible {
+  outline-offset: 2px;
+}
+.palette-name {
+  text-align: center;
+  line-height: 18px;
+}
+.palette-preview {
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--bg);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 7%, transparent);
+}
+.palette-preview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.palette-check {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--button);
+  color: var(--button-text);
+  animation: check 180ms var(--ease-out);
+}
+@media (max-width: 920px) {
+  .theme-tools {
+    gap: 0;
+  }
+  .theme-tools > .theme-switch,
+  .palette-pop > .icon.trigger {
+    width: 32px;
+  }
+}
+@media (forced-colors: active) {
+  .palette-grid button[aria-checked='true'] {
+    border: 2px solid Highlight;
+  }
+}

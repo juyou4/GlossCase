@@ -1,0 +1,189 @@
+/* Bundled inline by the HTML exporter. No fonts, scripts or network assets. */
+:root {
+  color-scheme: light;
+  --main: #194c3c;
+  --fine: #dfe5df;
+  background: #fafbf7;
+  color: #24332c;
+}
+body {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 6vh 6vw 16vh;
+  font:
+    17px/1.95 Georgia,
+    'Songti SC',
+    'Microsoft YaHei',
+    serif;
+  overflow-wrap: anywhere;
+}
+header {
+  border-bottom: 1px solid var(--fine);
+  margin-bottom: 2em;
+  padding-bottom: 1.2em;
+}
+header small,
+summary,
+aside b,
+.details,
+.back {
+  font:
+    500 14px/1.5 system-ui,
+    sans-serif;
+  color: var(--main);
+}
+header small {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+header strong {
+  font: 700 20px/1.2 Georgia;
+  color: var(--main);
+  letter-spacing: -0.04em;
+}
+h1,
+h2 {
+  line-height: 1.45;
+  color: #15392d;
+  scroll-margin-top: 5vh;
+}
+h1 {
+  font-size: clamp(1.55em, 4.6vw, 2em);
+  margin: 1em 0 0.35em;
+}
+h2 {
+  font-size: 1.34em;
+  margin-top: 1.8em;
+}
+em {
+  color: #5c6d64;
+}
+a,
+summary,
+b {
+  color: var(--main);
+}
+a {
+  text-underline-offset: 4px;
+}
+a.quote {
+  background: linear-gradient(#f8e9b2, #f8e9b2) bottom/100% 74% no-repeat;
+  text-decoration: none;
+  scroll-margin-top: 28vh;
+  border-radius: 3px;
+  color: inherit;
+}
+.quote:hover,
+.quote:focus-visible,
+.quote:target {
+  background: #ffe58c;
+}
+sup {
+  font: 600 0.68em/1 system-ui;
+  margin-inline: 3px;
+  color: #806621;
+}
+.tooltip {
+  pointer-events: none;
+  display: none;
+  position: fixed;
+  bottom: 1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  box-sizing: border-box;
+  width: min(92vw, 32rem);
+  border: 1px solid #d9e3d8;
+  background: #fff;
+  padding: 17px 22px;
+  max-height: min(34vh, 16em);
+  overflow: hidden;
+  white-space: pre-wrap;
+  box-shadow: 0 14px 48px #233a3121;
+  border-radius: 14px;
+  font: 15px/1.75 system-ui;
+  color: #284536;
+  text-align: left;
+}
+.tooltip b {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--main);
+}
+.quote:hover .tooltip,
+.quote:focus .tooltip {
+  display: block;
+}
+@media (min-width: 1440px) {
+  .tooltip {
+    top: 30vh;
+    left: calc(50% + 393px);
+    bottom: auto;
+    transform: none;
+    width: min(23rem, calc(50vw - 420px));
+  }
+}
+p,
+blockquote,
+pre {
+  white-space: pre-wrap;
+}
+pre {
+  font:
+    14px/1.68 ui-monospace,
+    Consolas,
+    monospace;
+  padding: 20px;
+  background: #eef2ec;
+  border-radius: 10px;
+  tab-size: 4;
+}
+aside {
+  padding: 20px 26px;
+  background: #eff4ee;
+  margin: 24px 0;
+  border-radius: 14px;
+  scroll-margin-top: 12vh;
+}
+aside:target {
+  outline: 2px solid #6a927d;
+}
+aside p:last-child {
+  margin-bottom: 0;
+}
+.back {
+  float: right;
+  text-decoration: none;
+}
+blockquote {
+  margin: 12px 0;
+  border-left: 3px solid #66947a;
+  padding-left: 16px;
+  color: #506457;
+}
+details {
+  margin-top: 12px;
+}
+summary {
+  cursor: pointer;
+}
+section {
+  border-top: 1px solid var(--fine);
+  margin-top: 3em;
+}
+@media print {
+  .tooltip,
+  .back {
+    display: none !important;
+  }
+  aside {
+    break-inside: avoid;
+  }
+  details > p {
+    display: block;
+  }
+  body {
+    padding: 0;
+  }
+}

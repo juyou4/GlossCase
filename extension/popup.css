@@ -1,0 +1,271 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --bg: #fff;
+  --text: #18223b;
+  --muted: #57647d;
+  --line: #e3e8f2;
+  --tint: #f1f5ff;
+  --accent: #3855b1;
+  --track: #b9c1d2;
+  --good: #22735e;
+  --warn: #904516;
+  --warn-bg: #fff3e8;
+  font:
+    14px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI Variable Text',
+    'Segoe UI',
+    'PingFang SC',
+    'Microsoft YaHei UI',
+    'Microsoft YaHei',
+    sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #191e2b;
+    --text: #f1f3fd;
+    --muted: #b1bed6;
+    --line: #353d50;
+    --tint: #252f47;
+    --accent: #adbbff;
+    --track: #54627d;
+    --good: #86ddbd;
+    --warn: #ffc48c;
+    --warn-bg: #3b2c27;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+body,
+h1,
+p {
+  margin: 0;
+}
+body {
+  width: 342px;
+  padding: 17px 19px 15px;
+}
+header,
+.sync,
+.line,
+#intro,
+button {
+  display: flex;
+  align-items: center;
+}
+header {
+  gap: 9px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+header img {
+  border-radius: 10px;
+  box-shadow: 0 3px 9px #1821521a;
+}
+header strong {
+  letter-spacing: -0.55px;
+  font-size: 18px;
+}
+strong,
+b,
+h1 {
+  font-weight: 630;
+}
+button {
+  background: none;
+  color: var(--accent);
+  border: 0;
+  cursor: pointer;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 570;
+  border-radius: 8px;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+button:hover:not(.primary):not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#connection {
+  margin-left: auto;
+  min-height: 29px;
+  font-size: 12px;
+  color: var(--muted);
+}
+#connection i {
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+#connection[data-state='ready'] {
+  color: var(--good);
+}
+#connection[data-state='offline'] {
+  color: var(--warn);
+}
+#current,
+#intro {
+  padding: 16px 0;
+}
+#intro {
+  gap: 13px;
+}
+#intro svg {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+  stroke-width: 2.2;
+}
+.paper {
+  fill: var(--tint);
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 18px;
+  height: 18px;
+}
+p,
+footer,
+.eyebrow {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+h1 {
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: -0.2px;
+}
+#heading {
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 5px 0 14px;
+  font-size: 16px;
+}
+.primary {
+  height: 40px;
+  width: 100%;
+  background: #405dba;
+  color: white;
+  font-size: 14px;
+  border-radius: 13px;
+  box-shadow: 0 3px 7px #3147a620;
+}
+.primary:hover {
+  background: #3550ae;
+}
+.sync {
+  position: relative;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.sync div {
+  max-width: 230px;
+}
+label p,
+#intro p,
+#problem p,
+#pending p {
+  margin-top: 4px;
+}
+input {
+  position: relative;
+  margin: 0;
+  appearance: none;
+  background: var(--track);
+  width: 39px;
+  height: 23px;
+  border-radius: 20px;
+  cursor: pointer;
+  flex: none;
+}
+input:checked {
+  background: #4965c8;
+}
+input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  display: block;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 4px #19234833;
+}
+input:checked::after {
+  transform: translateX(16px);
+}
+#problem,
+#pending,
+#feedback {
+  padding: 12px 14px;
+  border-radius: 13px;
+  background: var(--tint);
+  margin-bottom: 14px;
+}
+#problem {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+#problem p {
+  color: inherit;
+}
+.line {
+  justify-content: space-between;
+}
+#discard {
+  margin-top: 7px;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--muted);
+}
+#feedback {
+  color: var(--accent);
+}
+footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 11.5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  input,
+  input::after,
+  .primary {
+    transition:
+      background-color 0.16s,
+      transform 0.18s;
+  }
+  .primary:active:not(:disabled) {
+    transform: scale(0.975);
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "app": {
+    "windows": [
+      {
+        "title": "GlossCase",
+        "width": 1370,
+        "height": 872,
+        "minWidth": 820,
+        "minHeight": 565,
+        "center": true,
+        "resizable": true,
+        "backgroundColor": "#f4f4f5",
+        "dragDropEnabled": false,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="none" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" class="ti ti-folders" aria-hidden="true">
+  <style>
+    .ti-folders .gc-tile {transform-origin:20px 20px; animation:ti-stack-tile .62s cubic-bezier(.31,.72,.22,1) infinite}
+    .ti-folders .gc-two {animation-delay:45ms}
+    .ti-folders .gc-three {animation-delay:88ms}
+    .ti-folders .gc-four {animation-delay:130ms}
+    @keyframes ti-stack-tile {0%,75%,100%{transform:none}28%{transform:translateY(-5px) scale(1.09)}52%{transform:translateY(1px) scale(.98)}}
+  </style>
+  <defs>
+    <linearGradient id="ti-tile-blue" x2=".22" y2="1"><stop stop-color="#91C5FF"/><stop offset="1" stop-color="#4B8EF7"/></linearGradient>
+    <linearGradient id="ti-tile-lavender" x2=".22" y2="1"><stop stop-color="#C7B4FF"/><stop offset="1" stop-color="#9A73EE"/></linearGradient>
+    <linearGradient id="ti-tile-mint" x2=".22" y2="1"><stop stop-color="#91E0D2"/><stop offset="1" stop-color="#3DB4AA"/></linearGradient>
+    <linearGradient id="ti-tile-amber" x2=".22" y2="1"><stop stop-color="#FFD18C"/><stop offset="1" stop-color="#F3A14E"/></linearGradient>
+  </defs>
+  <g transform="translate(4 7)" stroke="none">
+    <g class="gc-tile gc-one">
+      <path d="M0 12Q0 3 9 3H14C20 3 19 9 26 9H31Q40 9 40 18V29Q40 37 31 37H9Q0 37 0 28Z" fill="#3875D6"/>
+      <rect x="5" y="11" width="30" height="18" rx="4" fill="white" opacity=".88"/>
+      <path d="M0 22Q0 15 8 15H32Q40 15 40 22V29Q40 37 31 37H9Q0 37 0 28Z" fill="url(#ti-tile-blue)"/>
+    </g>
+  </g>
+  <g transform="translate(52 7)" stroke="none">
+    <g class="gc-tile gc-two">
+      <path d="M0 12Q0 3 9 3H14C20 3 19 9 26 9H31Q40 9 40 18V29Q40 37 31 37H9Q0 37 0 28Z" fill="#8455D0"/>
+      <rect x="5" y="11" width="30" height="18" rx="4" fill="white" opacity=".88"/>
+      <path d="M0 22Q0 15 8 15H32Q40 15 40 22V29Q40 37 31 37H9Q0 37 0 28Z" fill="url(#ti-tile-lavender)"/>
+    </g>
+  </g>
+  <g transform="translate(4 51)" stroke="none">
+    <g class="gc-tile gc-three">
+      <path d="M0 12Q0 3 9 3H14C20 3 19 9 26 9H31Q40 9 40 18V29Q40 37 31 37H9Q0 37 0 28Z" fill="#27918B"/>
+      <rect x="5" y="11" width="30" height="18" rx="4" fill="white" opacity=".88"/>
+      <path d="M0 22Q0 15 8 15H32Q40 15 40 22V29Q40 37 31 37H9Q0 37 0 28Z" fill="url(#ti-tile-mint)"/>
+    </g>
+  </g>
+  <g transform="translate(52 51)" stroke="none">
+    <g class="gc-tile gc-four">
+      <path d="M0 12Q0 3 9 3H14C20 3 19 9 26 9H31Q40 9 40 18V29Q40 37 31 37H9Q0 37 0 28Z" fill="#D78436"/>
+      <rect x="5" y="11" width="30" height="18" rx="4" fill="white" opacity=".88"/>
+      <path d="M0 22Q0 15 8 15H32Q40 15 40 22V29Q40 37 31 37H9Q0 37 0 28Z" fill="url(#ti-tile-amber)"/>
+    </g>
+  </g>
+</svg>

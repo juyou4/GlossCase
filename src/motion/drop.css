@@ -1,0 +1,280 @@
+/* Fixed 32px anchor. Nothing in the moving preview can intercept a drop. */
+.drag-card {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 32px;
+  height: 32px;
+  z-index: 191;
+  will-change: transform;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.drag-card *,
+.drag-guide * {
+  pointer-events: none;
+}
+.drag-title {
+  position: absolute;
+  top: -3px;
+  left: -4px;
+  display: block;
+  height: 38px;
+  line-height: 38px;
+  width: max-content;
+  max-width: min(258px, 42vw);
+  padding: 0 15px 0 40px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  font-weight: 550;
+  border-radius: 15px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow:
+    var(--lift),
+    0 0 0 1px var(--edge);
+  transform-origin: 20px center;
+  transition:
+    opacity 90ms,
+    transform 0.16s var(--ease-out);
+}
+.drag-paper {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  transition:
+    transform 0.16s var(--ease-out),
+    background-color 0.12s,
+    box-shadow 0.12s,
+    border-radius 0.14s;
+}
+.drag-card.over .drag-title {
+  opacity: 0;
+  transform: scaleX(0.1) scaleY(0.8);
+  transition-duration: 60ms, 0.12s;
+}
+.drag-card.over .drag-paper {
+  background: var(--panel);
+  border-radius: 8px;
+  transform: rotate(-6deg) scale(0.92);
+  box-shadow:
+    0 0 0 1px var(--tint-border),
+    0 3px 10px rgba(0, 0, 0, 0.18),
+    2px -2px 0 0 var(--panel);
+}
+.drag-card.over .drag-paper::before,
+.drag-card.over .drag-paper::after {
+  content: '';
+  position: absolute;
+}
+.drag-card.over .drag-paper::before {
+  width: 15px;
+  height: 15px;
+  right: -5px;
+  bottom: -4px;
+  border-radius: 50%;
+  background: var(--button);
+  box-shadow: 0 0 0 1.6px var(--panel);
+}
+.drag-card.over .drag-paper::after {
+  right: -0.6px;
+  bottom: 2px;
+  width: 6px;
+  height: 3px;
+  border-left: 2px solid var(--button-text);
+  border-bottom: 2px solid var(--button-text);
+  transform: rotate(-39deg);
+}
+.drag-card.same .drag-paper::before {
+  background: var(--muted);
+}
+.drag-card.same .drag-paper::after {
+  right: -1px;
+  bottom: 2.5px;
+  border-left: 0;
+  transform: rotate(6deg);
+}
+.drag-card.releasing .drag-title {
+  opacity: 0;
+}
+.moving-file,
+.moving-file * {
+  cursor: grabbing !important;
+}
+.moving-file :is(.rail-hover, .floating-help, .folder-manage, .row-star, .toast) {
+  visibility: hidden;
+}
+.row-grip {
+  position: absolute;
+  width: 7px;
+  height: 14px;
+  top: calc(50% - 7px);
+  left: 4px;
+  opacity: 0;
+  color: var(--icon);
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+html:not(.moving-file) .row-button:hover .row-grip {
+  opacity: 0.55;
+}
+.row-button[data-movable] {
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+}
+.row-button[data-movable] img {
+  -webkit-user-drag: none;
+}
+.drag-source {
+  opacity: 0.4;
+}
+.moving-file .row-surface:has(.drag-source) {
+  outline: 1px dashed var(--focus);
+  outline-offset: -2px;
+}
+.moving-file .side .nav-item:not([data-show-shelf], [data-view='folder'], [data-view='queue']) {
+  opacity: 0.66;
+}
+.moving-file .side .nav-item[data-view='queue'],
+.moving-file .side .folder-row .nav-item {
+  background: color-mix(in srgb, var(--paper) 63%, transparent);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  transition:
+    background-color 0.11s,
+    box-shadow 0.11s,
+    color 0.11s;
+}
+.moving-file .folder-row:is(.folder-over, .folder-same) .nav-item small {
+  display: none;
+}
+.external-drop .side .nav-item[data-view='queue'].folder-over,
+.moving-file .side .nav-item[data-view='queue'].folder-over,
+.external-drop .side .folder-over .nav-item,
+.moving-file .side .folder-over .nav-item,
+.moving-file .side .shelf-armed {
+  font-weight: 650;
+  color: var(--accent);
+  background: var(--highlight);
+  box-shadow:
+    inset 0 0 0 2px var(--focus),
+    inset 0 0 0 4px var(--paper);
+}
+.moving-file .folder-row:is(.folder-over, .folder-same) .nav-item {
+  gap: 8px;
+}
+.moving-file .folder-row:is(.folder-over, .folder-same) .nav-item > span {
+  padding: 0;
+  text-align: left;
+  max-width: 65%;
+  font-size: 13px;
+}
+.moving-file .folder-row:is(.folder-over, .folder-same) .nav-item > span::after {
+  display: block;
+  content: '松开移入';
+  font-size: 10.5px;
+  font-weight: 500;
+}
+.moving-file .folder-row.folder-same .nav-item > span::after {
+  content: '已在这里';
+}
+.moving-file .side .nav-item[data-view='queue'].folder-same,
+.moving-file .side .folder-same .nav-item {
+  color: var(--muted);
+  background: var(--hover);
+}
+.moving-file .folder-row.near-icon .nav-item > span {
+  margin-left: auto;
+  text-align: right;
+}
+.external-drop .folder-over .folder-icon,
+.moving-file .folder-over .folder-icon {
+  transform: scale(1.19);
+}
+.external-drop::after {
+  content: '';
+  position: fixed;
+  inset: 5px;
+  border: 2px dashed var(--focus);
+  border-radius: 20px;
+  z-index: 120;
+  pointer-events: none;
+}
+.external-drop .folder-manage {
+  visibility: hidden;
+}
+.shelf-armed::before {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 13px;
+  right: 13px;
+  height: 2px;
+  background: var(--accent);
+  animation: shelf-arm 0.28s linear both;
+  transform-origin: left;
+}
+@keyframes shelf-arm {
+  from {
+    transform: scaleX(0);
+  }
+}
+.drag-guide {
+  position: fixed;
+  bottom: clamp(20px, 5vh, 44px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+  max-width: 85vw;
+  width: max-content;
+  padding: 11px 18px;
+  z-index: 190;
+  color: var(--float-text);
+  background: var(--float-bg);
+  border: 1px solid #ffffff24;
+  box-shadow:
+    0 9px 26px rgba(0, 0, 0, 0.16),
+    0 2px 6px rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+  border-radius: 18px;
+  white-space: nowrap;
+  animation: toast-in 0.18s var(--ease-out);
+}
+.drag-guide strong {
+  font-size: 13px;
+  color: var(--float-text);
+  font-weight: 550;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.drag-guide kbd {
+  background: #ffffff1d;
+  color: #fafaff;
+  border: 1px solid #ffffff26;
+  box-shadow: none;
+  margin-left: 9px;
+  border-radius: 6px;
+}
+.drag-guide span {
+  flex: none;
+}
+@media (max-width: 1170px) {
+  .moving-file .side .folder-row .nav-item {
+    padding-inline: 9px;
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drag-card.over .drag-paper {
+    transform: none;
+  }
+  .moving-file .folder-over .folder-icon {
+    transform: none;
+  }
+}

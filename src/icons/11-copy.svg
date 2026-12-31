@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision" class="ti ti-copy" aria-hidden="true">
+  <style>
+.ti-copy .front { animation: ti-cp-front 2.2s cubic-bezier(.34, 1.25, .64, 1) infinite; transform-origin: 54px 56px; }
+    .ti-copy .chk   { stroke-dasharray: 28; animation: ti-cp-chk 2.2s ease-in-out infinite; }
+    @keyframes ti-cp-front {
+      0%, 100% { transform: translate(0px, 0px); }
+      24%      { transform: translate(-4px, -4px); }
+      50%, 82% { transform: translate(2px, 2px); }
+    }
+    @keyframes ti-cp-chk {
+      0%, 30%   { stroke-dashoffset: 28; opacity: .15; }
+      54%, 82%  { stroke-dashoffset: 0;  opacity: 1; }
+      95%, 100% { stroke-dashoffset: -28; opacity: .15; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ti-copy .front, .ti-copy .chk { animation: none; transform: none; stroke-dashoffset: 0; opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <mask id="ti-cp-back-mask" maskUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="96" height="96" fill="#ffffff" stroke="none"/>
+      <rect class="front" x="30.1" y="28.1" width="51.8" height="57.8" rx="18.9" fill="#000000" stroke="none"/>
+    </mask>
+  </defs>
+  <!-- True masked back document (zero opaque white cutout!) -->
+  <g mask="url(#ti-cp-back-mask)" opacity=".52">
+    <rect x="15" y="13" width="45" height="52" rx="14" fill="currentColor" fill-opacity=".06"/>
+  </g>
+  <!-- 100% transparent foreground card + animated checkmark -->
+  <g class="front">
+    <rect x="33" y="31" width="46" height="52" rx="16" fill="currentColor" fill-opacity=".08"/>
+    <path class="chk" d="M 46.5 57.5 L 52.2 63.2 Q 54 65 55.8 63.1 L 66 51.5" stroke-width="5.0"/>
+  </g>
+</svg>

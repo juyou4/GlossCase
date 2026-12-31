@@ -1,0 +1,19 @@
+[package]
+name = "glosscase"
+version = "0.5.0"
+description = "GlossCase local reading library"
+edition = "2021"
+default-run = "glosscase"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+glosscase-core = { path = "../crates/library" }
+tauri = { version = "2", features = [] }
+serde_json = "1"
+open = "5"
+rfd = { version = "0.15", default-features = false }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

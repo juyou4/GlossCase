@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision" class="ti ti-chat" aria-hidden="true">
+  <style>
+.ti-chat .bubble { animation: ti-ch-bub 2.0s ease-in-out infinite; transform-origin: 48px 50px; }
+    .ti-chat .d1     { animation: ti-ch-dot 2.0s ease-in-out 0.00s infinite; }
+    .ti-chat .d2     { animation: ti-ch-dot 2.0s ease-in-out 0.16s infinite; }
+    .ti-chat .d3     { animation: ti-ch-dot 2.0s ease-in-out 0.32s infinite; }
+    @keyframes ti-ch-bub {
+      0%, 100% { transform: scale(1); }
+      45%      { transform: scale(1.03); }
+    }
+    @keyframes ti-ch-dot {
+      0%, 24%, 100% { transform: translateY(0px) scale(1); opacity: .48; }
+      44%           { transform: translateY(-4.5px) scale(1.18); opacity: 1; }
+      66%           { transform: translateY(0px) scale(1); opacity: .55; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ti-chat .bubble, .ti-chat .d1, .ti-chat .d2, .ti-chat .d3 { animation: none; transform: none; }
+      .ti-chat .d1, .ti-chat .d2, .ti-chat .d3 { opacity: .82; }
+    }
+  </style>
+
+  <g class="bubble">
+    <path d="M 35 19 H 61 A 21 21 0 0 1 82 40 V 50 A 21 21 0 0 1 61 71 H 41 C 33 74, 26 81.5, 22 79.5 C 18.5 77.8, 22 72, 23 68 A 21 21 0 0 1 14 50 V 40 A 21 21 0 0 1 35 19 Z" fill="currentColor" fill-opacity=".08"/>
+    <circle class="d1" cx="34.5" cy="45" r="3.8" fill="currentColor" stroke="none"/>
+    <circle class="d2" cx="48.0" cy="45" r="3.8" fill="currentColor" stroke="none"/>
+    <circle class="d3" cx="61.5" cy="45" r="3.8" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

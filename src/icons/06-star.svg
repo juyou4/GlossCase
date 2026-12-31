@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision" class="ti ti-star" aria-hidden="true">
+  <style>
+.ti-star .star-grp  { animation: ti-str-pop  2.2s cubic-bezier(.34, 1.4, .64, 1) infinite; transform-origin: 48px 50px; }
+    .ti-star .star-fill { animation: ti-str-fill 2.2s ease-in-out infinite; }
+    .ti-star .sheen     { animation: ti-str-shn  2.2s ease-in-out infinite; }
+    .ti-star .s1        { animation: ti-str-s1   2.2s ease-out infinite; transform-origin: 80px 18px; }
+    .ti-star .s2        { animation: ti-str-s2   2.2s ease-out infinite; transform-origin: 16px 24px; }
+    .ti-star .s3        { animation: ti-str-s3   2.2s ease-out infinite; transform-origin: 78px 75px; }
+    @keyframes ti-str-pop {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      14%      { transform: scale(0.86) rotate(-10deg); }
+      32%      { transform: scale(1.13) rotate(10deg); }
+      46%      { transform: scale(0.97) rotate(-2deg); }
+      62%      { transform: scale(1) rotate(0deg); }
+    }
+    @keyframes ti-str-fill {
+      0%, 14%   { fill-opacity: .08; }
+      32%, 68%  { fill-opacity: .76; }
+      88%, 100% { fill-opacity: .08; }
+    }
+    @keyframes ti-str-shn {
+      0%, 34%   { transform: translateX(-64px); opacity: 0; }
+      44%       { opacity: 1; }
+      66%       { transform: translateX(64px); opacity: 0; }
+      100%      { transform: translateX(64px); opacity: 0; }
+    }
+    @keyframes ti-str-s1 {
+      0%, 24%   { opacity: 0; transform: scale(.3) rotate(-25deg); }
+      40%       { opacity: 1; transform: scale(1.15) rotate(0deg); }
+      62%, 100% { opacity: 0; transform: scale(.3) rotate(25deg); }
+    }
+    @keyframes ti-str-s2 {
+      0%, 34%   { opacity: 0; transform: scale(.3) rotate(25deg); }
+      50%       { opacity: .95; transform: scale(1.05) rotate(0deg); }
+      72%, 100% { opacity: 0; transform: scale(.3) rotate(-25deg); }
+    }
+    @keyframes ti-str-s3 {
+      0%, 44%   { opacity: 0; transform: scale(.3) rotate(-20deg); }
+      60%       { opacity: .95; transform: scale(1.05) rotate(0deg); }
+      82%, 100% { opacity: 0; transform: scale(.3) rotate(20deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ti-star * { animation: none !important; transform: none; }
+      .ti-star .star-fill { fill-opacity: .14; }
+      .ti-star .sheen { opacity: 0; }
+      .ti-star .s1 { opacity: .7; }
+      .ti-star .s2, .ti-star .s3 { opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <mask id="ti-st-sheen-mask" maskUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="96" height="96" fill="#ffffff" stroke="none"/>
+      <g class="sheen">
+        <rect x="38" y="6" width="16" height="90" transform="rotate(24 48 50)" fill="#383838" stroke="none"/>
+      </g>
+    </mask>
+  </defs>
+  <g fill="currentColor" stroke="none">
+    <path class="s1" d="M 80 10 Q 80 18 88 18 Q 80 18 80 26 Q 80 18 72 18 Q 80 18 80 10 Z"/>
+    <path class="s2" d="M 16 17 Q 16 24 23 24 Q 16 24 16 31 Q 16 24 9 24 Q 16 24 16 17 Z"/>
+    <path class="s3" d="M 78 68 Q 78 75 85 75 Q 78 75 78 82 Q 78 75 71 75 Q 78 75 78 68 Z"/>
+  </g>
+  <g class="star-grp">
+    <path class="star-fill" d="M 44.48 21.82 Q 48.00 16.00 51.52 21.82 L 55.33 28.13 Q 59.05 34.29 66.06 35.93 L 73.24 37.60 Q 79.86 39.15 75.41 44.29 L 70.59 49.86 Q 65.88 55.31 66.49 62.48 L 67.11 69.83 Q 67.69 76.60 61.42 73.96 L 54.63 71.10 Q 48.00 68.30 41.37 71.10 L 34.58 73.96 Q 28.31 76.60 28.89 69.83 L 29.51 62.48 Q 30.12 55.31 25.41 49.86 L 20.59 44.29 Q 16.14 39.15 22.76 37.60 L 29.94 35.93 Q 36.95 34.29 40.67 28.13 L 44.48 21.82 Z" fill="currentColor" fill-opacity=".08" mask="url(#ti-st-sheen-mask)" stroke="none"/>
+    <path d="M 44.48 21.82 Q 48.00 16.00 51.52 21.82 L 55.33 28.13 Q 59.05 34.29 66.06 35.93 L 73.24 37.60 Q 79.86 39.15 75.41 44.29 L 70.59 49.86 Q 65.88 55.31 66.49 62.48 L 67.11 69.83 Q 67.69 76.60 61.42 73.96 L 54.63 71.10 Q 48.00 68.30 41.37 71.10 L 34.58 73.96 Q 28.31 76.60 28.89 69.83 L 29.51 62.48 Q 30.12 55.31 25.41 49.86 L 20.59 44.29 Q 16.14 39.15 22.76 37.60 L 29.94 35.93 Q 36.95 34.29 40.67 28.13 L 44.48 21.82 Z"/>
+  </g>
+</svg>

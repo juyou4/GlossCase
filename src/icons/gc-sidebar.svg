@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" class="ti ti-sidebar" aria-hidden="true">
+  <style>
+    .ti-sidebar .gc-panel {transform-origin: 20px 48px; animation: ti-rail-unfold .56s cubic-bezier(.23,1,.32,1) infinite}
+    .ti-sidebar .gc-point {animation: ti-rail-point .56s cubic-bezier(.2,.7,.25,1) infinite}
+    @keyframes ti-rail-unfold {0%,100%{transform:none}38%{transform:scaleX(.72)}68%{transform:scaleX(1.08)}}
+    @keyframes ti-rail-point {0%,100%{transform:none}40%{transform:translateX(7px)}74%{transform:translateX(-1px)}}
+  </style>
+  <rect x="9" y="14" width="78" height="68" rx="17" fill="currentColor" fill-opacity=".035"/>
+  <g class="gc-panel" stroke="none">
+    <rect x="18" y="23" width="24" height="50" rx="8" fill="currentColor" opacity=".89"/>
+    <path d="M25 36H35M25 47H32" stroke="var(--panel,white)" stroke-width="4.1"/>
+  </g>
+  <g class="gc-direction"><path class="gc-point" d="M57 37L68 48L57 59" stroke-width="7.5"/></g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>GlossCase · 工程与 AI 阅读精选</title>
+  </head>
+  <body>
+    <outline text="精选与主题" title="精选与主题">
+      <outline type="rss" text="BestBlogs · 周刊" title="BestBlogs · 周刊" xmlUrl="https://www.bestblogs.dev/feeds/rss/newsletter" htmlUrl="https://www.bestblogs.dev/" />
+      <outline type="rss" text="BestBlogs · Agent 文章（85 分起）" title="BestBlogs · Agent 文章（85 分起）" xmlUrl="https://www.bestblogs.dev/zh/feeds/rss?keyword=Agent&amp;minScore=85&amp;type=article" htmlUrl="https://www.bestblogs.dev/" />
+    </outline>
+    <outline text="论文" title="论文">
+      <outline type="rss" text="arXiv · 软件工程 cs.SE" title="arXiv · 软件工程 cs.SE" xmlUrl="https://rss.arxiv.org/rss/cs.SE" htmlUrl="https://arxiv.org/list/cs.SE/recent" />
+    </outline>
+    <outline text="工程团队" title="工程团队">
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" />
+      <outline type="rss" text="OpenAI Developers" title="OpenAI Developers" xmlUrl="https://developers.openai.com/rss.xml" htmlUrl="https://developers.openai.com/" />
+      <outline type="rss" text="Anthropic Engineering · BestBlogs 转换源" title="Anthropic Engineering · BestBlogs 转换源" xmlUrl="https://api.bestblogs.dev/feed/anthropic-engineering" htmlUrl="https://www.anthropic.com/engineering" />
+      <outline type="rss" text="Anthropic News · BestBlogs 转换源" title="Anthropic News · BestBlogs 转换源" xmlUrl="https://rsshub.bestblogs.dev/anthropic/news" htmlUrl="https://www.anthropic.com/news" />
+      <outline type="rss" text="Anthropic Research · Olshansk 转换源" title="Anthropic Research · Olshansk 转换源" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml" htmlUrl="https://www.anthropic.com/research" />
+      <outline type="rss" text="Google DeepMind" title="Google DeepMind" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/" />
+      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog/" />
+    </outline>
+    <outline text="技术作者" title="技术作者">
+      <outline type="rss" text="Simon Willison" title="Simon Willison" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline type="rss" text="Mitchell Hashimoto" title="Mitchell Hashimoto" xmlUrl="https://mitchellh.com/feed.xml" htmlUrl="https://mitchellh.com/" />
+    </outline>
+  </body>
+</opml>

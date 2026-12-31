@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" class="ti ti-rss" aria-hidden="true">
+  <style>
+    .ti-rss .inner {animation:ti-broadcast 1s ease-in-out infinite;transform-origin:21px 75px}
+    .ti-rss .outer {animation:ti-broadcast 1s .09s ease-in-out infinite;transform-origin:21px 75px}
+    @keyframes ti-broadcast {0%,100%{transform:none;opacity:1}20%{transform:scale(.7);opacity:.35}45%{transform:scale(1.06)}65%{transform:scale(1);opacity:1}}
+  </style>
+  <circle cx="23" cy="73" r="5.5" fill="currentColor" stroke-width="3"/>
+  <path class="inner" d="M18 43A35 35 0 0 1 53 78"/>
+  <path class="outer" d="M18 18A60 60 0 0 1 78 78"/>
+</svg>

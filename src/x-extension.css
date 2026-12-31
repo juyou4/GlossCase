@@ -1,0 +1,145 @@
+.x-connect {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  flex: none;
+}
+.x-route,
+.x-controls,
+.x-prepared,
+.x-path {
+  display: flex;
+  align-items: center;
+}
+.x-route {
+  border-radius: 17px;
+  gap: 10px;
+  background: var(--soft);
+  padding: 14px 16px;
+}
+.x-route > svg {
+  color: var(--muted);
+}
+.x-route strong {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 660;
+}
+.x-route .hint {
+  margin-top: 3px;
+}
+.x-symbol,
+.x-inbox {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+.x-symbol {
+  background: #17191e;
+  color: #fff;
+}
+.x-symbol > svg {
+  width: 21px;
+  height: 21px;
+}
+.x-inbox {
+  color: var(--accent);
+  background: var(--panel);
+  box-shadow: var(--surface-shadow);
+  margin-right: 5px;
+}
+.x-controls {
+  justify-content: space-between;
+}
+.x-prepared {
+  font-size: 13px;
+  color: var(--green);
+  gap: 4px;
+}
+.x-connect ol {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  counter-reset: step;
+}
+.x-connect li {
+  display: flex;
+  gap: 11px;
+  align-items: baseline;
+  counter-increment: step;
+}
+.x-connect li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--soft);
+  color: var(--muted);
+  height: 23px;
+  width: 23px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 630;
+}
+.x-connect li > div {
+  flex: 1;
+  min-width: 0;
+}
+.x-connect li b {
+  font-size: 14px;
+  font-weight: 610;
+  line-height: 1.55;
+}
+.x-connect li p {
+  margin-top: 3px;
+}
+.x-path {
+  background: var(--soft);
+  border-radius: 10px;
+  gap: 8px;
+  margin-top: 7px;
+  padding: 4px 5px 4px 12px;
+}
+.x-path code {
+  font:
+    12px/1.45 ui-monospace,
+    Consolas,
+    monospace;
+  user-select: text;
+  cursor: text;
+  overflow-wrap: anywhere;
+  flex: 1;
+  min-width: 0;
+}
+.x-path .icon {
+  color: var(--accent);
+  flex: none;
+  width: 31px;
+  height: 31px;
+}
+.x-path .icon svg {
+  width: 16px;
+  height: 16px;
+}
+.x-footer .quiet {
+  padding-inline: 0;
+  color: var(--muted);
+}
+@media (max-height: 690px) {
+  .x-connect,
+  .x-connect ol {
+    gap: 10px;
+  }
+  .x-route {
+    padding: 10px 14px;
+  }
+  .x-path {
+    margin-top: 4px;
+  }
+}

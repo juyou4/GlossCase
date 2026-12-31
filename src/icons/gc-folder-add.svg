@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" class="ti ti-folder-add" aria-hidden="true">
+  <style>
+    .ti-folder-add .more {transform-origin:48px 51px;animation:ti-case-add 1s ease-in-out infinite}
+    @keyframes ti-case-add {0%,100%{transform:none}22%{transform:scale(.65) rotate(-16deg)}44%{transform:scale(1.16) rotate(90deg)}69%,100%{transform:rotate(90deg)}}
+  </style>
+  <path d="M13 32Q13 18 28 18H36Q42 18 47 24L50 27Q54 31 60 31H69Q83 31 83 45V62Q83 77 68 77H28Q13 77 13 62Z" fill="currentColor" fill-opacity=".08"/>
+  <path class="more" d="M48 40V62 M37 51H59"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" class="ti ti-inbox" aria-hidden="true">
+  <style>
+    .ti-inbox .letter { animation: ti-inbox-mail 1s ease-in-out infinite; }
+    @keyframes ti-inbox-mail { 0%,100% {transform:translateY(0)} 23%{transform:translateY(-9px)} 45%{transform:translateY(6px)} 66%{transform:translateY(-2px)} }
+  </style>
+  <path d="M34 23H31Q24 23 21 31L14 53V63Q14 76 27 76H69Q82 76 82 63V53L75 31Q72 23 65 23H62"/>
+  <path d="M14 53H29Q34 53 36 59Q38 66 48 66Q58 66 60 59Q62 53 67 53H82V63Q82 76 69 76H27Q14 76 14 63Z" fill="currentColor" fill-opacity=".08"/>
+  <path class="letter" d="M48 17V45M37 34L48 45L59 34"/>
+</svg>

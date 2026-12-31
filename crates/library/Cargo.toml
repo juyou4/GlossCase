@@ -1,0 +1,30 @@
+[package]
+name = "glosscase-core"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "glosscase-cli"
+path = "src/cli.rs"
+
+[[bin]]
+name = "glosscase-x"
+path = "src/x_host.rs"
+
+[target.'cfg(windows)'.dependencies]
+windows-registry = "0.101.0"
+
+[dependencies]
+rusqlite = { version = "0.37", features = ["bundled","backup"] }
+serde_json = "1"
+url = "2"
+dom_query = "0.28"
+reqwest = { version = "0.13", default-features=false, features=["blocking","native-tls","system-proxy","gzip"] }
+roxmltree = "0.21"
+chrono = "0.4"
+dirs = "6"
+anyhow = "1"
+sha2 = "0.11"
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="48" height="48" fill="none" stroke="currentColor" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision" class="ti ti-download" aria-hidden="true">
+  <style>
+.ti-download .arrow { animation: ti-dl-arr  2.0s cubic-bezier(.34, 1.25, .64, 1) infinite; }
+    .ti-download .tray  { animation: ti-dl-tray 2.0s ease-in-out infinite; transform-origin: 48px 76px; }
+    .ti-download .glow  { animation: ti-dl-glow 2.0s ease-in-out infinite; }
+    @keyframes ti-dl-arr {
+      0%, 100% { transform: translateY(0px); }
+      24%      { transform: translateY(-4.5px); }
+      52%      { transform: translateY(6px); }
+      68%, 88% { transform: translateY(0px); }
+    }
+    @keyframes ti-dl-tray {
+      0%, 40%   { transform: translateY(0px) scaleX(1); }
+      56%       { transform: translateY(3px) scaleX(1.04); }
+      74%, 100% { transform: translateY(0px) scaleX(1); }
+    }
+    @keyframes ti-dl-glow {
+      0%, 42%   { opacity: .18; }
+      58%, 74%  { opacity: .88; }
+      90%, 100% { opacity: .18; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ti-download .arrow, .ti-download .tray, .ti-download .glow { animation: none; transform: none; }
+      .ti-download .glow { opacity: .45; }
+    }
+  </style>
+
+  <g class="arrow">
+    <line x1="48" y1="18" x2="48" y2="55"/>
+    <path d="M 33.5 42.5 L 45.8 54.8 Q 48 57 50.2 54.8 L 62.5 42.5"/>
+  </g>
+  <g class="tray">
+    <path d="M 18 56 V 62 A 18 18 0 0 0 36 80 H 60 A 18 18 0 0 0 78 62 V 56" fill="currentColor" fill-opacity=".08"/>
+    <line class="glow" x1="35" y1="71" x2="61" y2="71" stroke-width="5.0"/>
+  </g>
+</svg>

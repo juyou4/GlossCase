@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "GlossCase · X 待读",
+  "version": "0.5.0",
+  "description": "在 X 上点书签或文章旁的纸袋，把当前帖子和长文放进本机 GlossCase 待读清单。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAthvlRrjbTB1D0jp1s9Karw3Qnh0LJGxfPJKUd5+VV0XV4Q6Eg9mEjEydaWCsBvbxLUIBC8HA+OVuXPnEv3faLCmHtDrk2ljJbTjIko0Ir7cpACPt2uu61rMC5PIze4+KySVsll/2g0m+nCmbQwKkaW/jYAsu+Qq9LWuAhDKeYjAi9bTXxqnPjAvdaACbUPt2S49MMFHl2GDW3aEJRJMqOfo9760EFhMRk0t8i2zaxirLvW98uiKhbSxkFof3VUFixQRYQtL689ITnCxJqOtLyLEhei3sZ001+TjLQBtSBOQipGF7hyziD15cI91b+yfC9YPMT0judd6U1B38xtNGxwIDAQAB",
+  "minimum_chrome_version": "112",
+  "icons": {
+    "128": "mark.png"
+  },
+  "action": {
+    "default_title": "GlossCase · X 待读",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "mark.png"
+    }
+  },
+  "permissions": ["nativeMessaging", "storage", "activeTab"],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://mobile.x.com/*",
+        "https://twitter.com/*",
+        "https://www.twitter.com/*",
+        "https://mobile.twitter.com/*"
+      ],
+      "js": ["shared.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "incognito": "not_allowed"
+}
